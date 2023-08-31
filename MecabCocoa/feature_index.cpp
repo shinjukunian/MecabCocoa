@@ -7,6 +7,7 @@
 #include <fstream>
 #include <string>
 #include <cstring>
+#include <utility>
 #include "param.h"
 #include "common.h"
 #include "utils.h"
@@ -253,8 +254,7 @@ bool EncoderFeatureIndex::buildFeature(LearnerPath *path) {
       feature_cache_.insert(std::pair
                             <std::string, std::pair<const int *, size_t> >
                             (key,
-                             std::make_pair<const int *, size_t>
-                             (path->rnode->fvector, 1)));
+                             std::make_pair(path->rnode->fvector, 1)));
     }
   }
 
@@ -272,8 +272,7 @@ bool EncoderFeatureIndex::buildFeature(LearnerPath *path) {
         return false;
       feature_cache_.insert(std::pair
                             <std::string, std::pair<const int *, size_t> >
-                            (key, std::make_pair<const int *, size_t>
-                             (path->fvector, 1)));
+                            (key, std::make_pair(path->fvector, 1)));
     }
   }
 
