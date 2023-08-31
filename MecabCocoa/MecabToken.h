@@ -7,7 +7,9 @@
 //
 
 #import <Foundation/Foundation.h>
-#import "MecabTokenizer.h"
+
+typedef NS_ENUM(NSInteger, dictionaryType);
+
 
 @interface MecabToken : NSObject
 

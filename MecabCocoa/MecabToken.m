@@ -8,6 +8,7 @@
 
 #import "MecabToken.h"
 #import "NSString+Mecab.h"
+#import "MecabTokenizer.h"
 
 @implementation MecabToken
 

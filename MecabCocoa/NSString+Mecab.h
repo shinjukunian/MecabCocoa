@@ -7,7 +7,10 @@
 //
 
 #import <Foundation/Foundation.h>
-#import "MecabTokenizer.h"
+@class MecabToken;
+
+typedef NS_ENUM(NSInteger, dictionaryType);
+
 @interface  NSString (NSString_Mecab)
 
 typedef NS_OPTIONS(NSInteger, japaneseScriptType){

@@ -9,6 +9,7 @@
 #import "NSString+Mecab.h"
 #import "MecabToken.h"
 #import "NSCharacterSet+Japanese.h"
+#import "MecabTokenizer.h"
 
 @implementation NSString (NSString_Mecab)
 

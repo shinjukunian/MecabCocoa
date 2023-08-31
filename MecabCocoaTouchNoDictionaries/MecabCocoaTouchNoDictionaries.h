@@ -15,10 +15,10 @@ FOUNDATION_EXPORT double MecabCocoaTouchNoDictionariesVersionNumber;
 FOUNDATION_EXPORT const unsigned char MecabCocoaTouchNoDictionariesVersionString[];
 
 
-#import "MecabToken.h"
-#import "NSString+Mecab.h"
-#import "MecabTokenizer.h"
-#import "NSCharacterSet+Japanese.h"
+#import <MecabCocoaTouchNoDictionaries/MecabToken.h>
+#import <MecabCocoaTouchNoDictionaries/NSString+Mecab.h>
+#import <MecabCocoaTouchNoDictionaries/MecabTokenizer.h>
+#import <MecabCocoaTouchNoDictionaries/NSCharacterSet+Japanese.h>
 // In this header, you should import all the public headers of your framework using statements like #import <MecabCocoaTouchNoDictionaries/PublicHeader.h>
 
 
