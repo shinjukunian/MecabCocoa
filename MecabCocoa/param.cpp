@@ -217,14 +217,12 @@ bool Param::open(const char *arg, const Option *opts) {
             f=str.find("%20");
         }
         size_t size=str.size()+1;
-        char *file= new char[size];
-        snprintf(file, size, "%s", str.c_str());
-//        sprintf(file, "%s",);
-          //  std::copy(str.begin(), str.end(), file);
+        snprintf(string, size, "%s", str.c_str());
+
 #ifdef DEBUG
-          printf("file: %s\n",file);
+          printf("file: %s\n",string);
 #endif
-        ptr[2]=file;
+        ptr[2]=string;
         
     }
     

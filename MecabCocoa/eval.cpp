@@ -67,7 +67,7 @@ class Eval {
     double re = (r == 0) ? 0 : 100.0 * c/r;
     double F = ((pr + re) == 0.0) ? 0 : 2 * pr * re /(pr + re);
     char buf[8192];
-    sprintf(buf, "%4.4f(%d/%d) %4.4f(%d/%d) %4.4f\n",
+    snprintf(buf, 8192, "%4.4f(%d/%d) %4.4f(%d/%d) %4.4f\n",
             pr,
             static_cast<int>(c),
             static_cast<int>(p),
